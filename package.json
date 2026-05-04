@@ -1,0 +1,12 @@
+{
+  "name": "productai-api",
+  "version": "1.0.0",
+  "description": "Simple product CRUD API with Express and in-memory storage",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "express": "^4.22.1"
+  }
+}
